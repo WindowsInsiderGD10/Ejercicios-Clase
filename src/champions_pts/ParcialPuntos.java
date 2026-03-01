@@ -33,3 +33,6 @@ public class Parcial_Pts {
     }
     
 }
+
+
+// Profe, puse este código aquí en la carpeta de Champions porque al intentar subirlo, me dió múltiples errores y pos eso, me estresé y lo puse aquí. ¿Cómo lo puse? Pues... creé un archivo dentro de esta carpeta del repositorio y Ctrl+C y Ctrl+V XD
